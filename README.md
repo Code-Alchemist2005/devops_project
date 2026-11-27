@@ -203,6 +203,8 @@ Ensure Docker is installed on the Jenkins execution machine and that the Jenkins
 **Category:** DevOps / CI/CD Automation  
 **Technologies:** Node.js, Express.js, GitHub, Jenkins, Docker
 
+Automated CI/CD deployment test - November 2026.
+
 ---
 
 *This project demonstrates how a web application can be integrated with an automated CI/CD pipeline to streamline building, containerization, and deployment.*
