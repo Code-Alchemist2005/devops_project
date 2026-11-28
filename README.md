@@ -205,6 +205,8 @@ Ensure Docker is installed on the Jenkins execution machine and that the Jenkins
 
 Automated CI/CD deployment test - November 2026.
 
+CI/CD pipeline verification - November 28, 2026.
+
 ---
 
 *This project demonstrates how a web application can be integrated with an automated CI/CD pipeline to streamline building, containerization, and deployment.*
